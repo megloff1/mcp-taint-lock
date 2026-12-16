@@ -1,0 +1,28 @@
+# Build & packaging artifacts
+/dist/
+/build/
+*.egg-info/
+
+# Internal docs & agent scratchpads
+/docs/
+.agy/
+.kimi/
+.claude/
+/CLAUDE.md
+/AGENTS.md
+
+# Python & uv/pytest caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
